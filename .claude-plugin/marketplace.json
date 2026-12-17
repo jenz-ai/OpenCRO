@@ -1,25 +1,25 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "jenz-cro-skills",
+  "name": "opencro",
   "owner": {
     "name": "Jenz",
     "email": "team@meetjenz.com"
   },
   "metadata": {
-    "description": "Free CRO skills for ecommerce stores from Jenz, and skills that connect your agent to Jenz.",
+    "description": "OpenCRO: the open-source CRO toolkit for ecommerce stores, by Jenz.",
     "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "jenz",
+      "name": "opencro",
       "description": "CRO skills for ecommerce stores: audits, customer voice, offer and AI search checks, A/B test planning, sizing and readouts. Plus Jenz skills for Jenz MCP.",
       "author": {
         "name": "Jenz",
         "url": "https://meetjenz.com"
       },
-      "source": "./plugins/jenz",
+      "source": "./plugins/opencro",
       "category": "productivity",
-      "homepage": "https://github.com/jenz-ai/cro-skills"
+      "homepage": "https://github.com/jenz-ai/OpenCRO"
     }
   ]
 }

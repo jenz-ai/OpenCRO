@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://meetjenz.com/audit/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills">
-    <img src="assets/opencro-banner-v2.png" alt="OpenCRO: free, open-source CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
+    <img src="assets/opencro-banner-v3.png" alt="OpenCRO: free, open-source CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
   </a>
 </p>
 
 <p align="center">
   <a href="#skills"><img src="https://img.shields.io/badge/skills-14-2A53A5" alt="14 skills"></a>
-  <a href="https://github.com/jenz-ai/cro-skills/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2A53A5" alt="MIT license"></a>
-  <a href="#install"><img src="https://img.shields.io/badge/install-npx%20skills%20add%20jenz--ai%2Fcro--skills-0F1115" alt="Install with npx skills add jenz-ai/cro-skills"></a>
+  <a href="https://github.com/jenz-ai/OpenCRO/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2A53A5" alt="MIT license"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/install-npx%20skills%20add%20jenz--ai%2Fcro--skills-0F1115" alt="Install with npx skills add jenz-ai/OpenCRO"></a>
   <a href="#works-with"><img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Claude%20Code%20%C2%B7%20Cursor%20%C2%B7%20Codex-2A53A5" alt="Works with Claude, ChatGPT, Claude Code, Cursor and Codex"></a>
 </p>
 
@@ -20,7 +20,7 @@ Claude, ChatGPT, Claude Code, Cursor or Codex, and your agent can work through a
 the way a good CRO consultant would: from your orders, your pages and what your customers actually write to you.
 
 ```bash
-npx skills add jenz-ai/cro-skills
+npx skills add jenz-ai/OpenCRO
 ```
 
 Most CRO advice is a checklist written for someone else's store. Add trust badges, shorten the checkout, put a timer
@@ -39,7 +39,7 @@ the MIT license. Fork them, change them, run them on client stores.
 
 ## Quick start
 
-1. Install them: `npx skills add jenz-ai/cro-skills`. Using the Claude app or ChatGPT? See [Install](#install).
+1. Install them: `npx skills add jenz-ai/OpenCRO`. Using the Claude app or ChatGPT? See [Install](#install).
 2. Give your agent read access to your store data. Shopify, WooCommerce, Magento, Google Analytics 4 or a few CSV
    exports all work.
 3. Ask: *"Run the Jenz CRO audit on my store."*
@@ -102,58 +102,58 @@ the A/B testing work from plan to sample size to statistical significance.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-cro-audit"><img src="assets/cards/jenz-cro-audit.png" alt="jenz-cro-audit: The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them."></a>
-<p><a href="plugins/jenz/skills/jenz-cro-audit"><b>jenz-cro-audit</b></a><br>The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them.</p>
+<a href="plugins/opencro/skills/jenz-cro-audit"><img src="assets/cards/jenz-cro-audit.png" alt="jenz-cro-audit: The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them."></a>
+<p><a href="plugins/opencro/skills/jenz-cro-audit"><b>jenz-cro-audit</b></a><br>The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-page-audit"><img src="assets/cards/cro-page-audit.png" alt="cro-page-audit: One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout."></a>
-<p><a href="plugins/jenz/skills/cro-page-audit"><b>cro-page-audit</b></a><br>One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-customer-voice"><img src="assets/cards/cro-customer-voice.png" alt="cro-customer-voice: Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer."></a>
-<p><a href="plugins/jenz/skills/cro-customer-voice"><b>cro-customer-voice</b></a><br>Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer.</p>
-</td>
-<td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-competitor-teardown"><img src="assets/cards/cro-competitor-teardown.png" alt="cro-competitor-teardown: One page type next to 3 to 5 competitors, and the gaps turned into tests for your store."></a>
-<p><a href="plugins/jenz/skills/cro-competitor-teardown"><b>cro-competitor-teardown</b></a><br>One page type next to 3 to 5 competitors, and the gaps turned into tests for your store.</p>
+<a href="plugins/opencro/skills/cro-page-audit"><img src="assets/cards/cro-page-audit.png" alt="cro-page-audit: One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout."></a>
+<p><a href="plugins/opencro/skills/cro-page-audit"><b>cro-page-audit</b></a><br>One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-offer-check"><img src="assets/cards/cro-offer-check.png" alt="cro-offer-check: Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values."></a>
-<p><a href="plugins/jenz/skills/cro-offer-check"><b>cro-offer-check</b></a><br>Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values.</p>
+<a href="plugins/opencro/skills/cro-customer-voice"><img src="assets/cards/cro-customer-voice.png" alt="cro-customer-voice: Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer."></a>
+<p><a href="plugins/opencro/skills/cro-customer-voice"><b>cro-customer-voice</b></a><br>Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/ai-search-visibility"><img src="assets/cards/ai-search-visibility.png" alt="ai-search-visibility: What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see."></a>
-<p><a href="plugins/jenz/skills/ai-search-visibility"><b>ai-search-visibility</b></a><br>What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-product-page-copy"><img src="assets/cards/cro-product-page-copy.png" alt="cro-product-page-copy: Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after."></a>
-<p><a href="plugins/jenz/skills/cro-product-page-copy"><b>cro-product-page-copy</b></a><br>Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after.</p>
-</td>
-<td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-test-plan"><img src="assets/cards/cro-test-plan.png" alt="cro-test-plan: Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test."></a>
-<p><a href="plugins/jenz/skills/cro-test-plan"><b>cro-test-plan</b></a><br>Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test.</p>
+<a href="plugins/opencro/skills/cro-competitor-teardown"><img src="assets/cards/cro-competitor-teardown.png" alt="cro-competitor-teardown: One page type next to 3 to 5 competitors, and the gaps turned into tests for your store."></a>
+<p><a href="plugins/opencro/skills/cro-competitor-teardown"><b>cro-competitor-teardown</b></a><br>One page type next to 3 to 5 competitors, and the gaps turned into tests for your store.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-test-sizing"><img src="assets/cards/cro-test-sizing.png" alt="cro-test-sizing: Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs."></a>
-<p><a href="plugins/jenz/skills/cro-test-sizing"><b>cro-test-sizing</b></a><br>Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs.</p>
+<a href="plugins/opencro/skills/cro-offer-check"><img src="assets/cards/cro-offer-check.png" alt="cro-offer-check: Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values."></a>
+<p><a href="plugins/opencro/skills/cro-offer-check"><b>cro-offer-check</b></a><br>Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-test-readout"><img src="assets/cards/cro-test-readout.png" alt="cro-test-readout: A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it."></a>
-<p><a href="plugins/jenz/skills/cro-test-readout"><b>cro-test-readout</b></a><br>A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it.</p>
+<a href="plugins/opencro/skills/ai-search-visibility"><img src="assets/cards/ai-search-visibility.png" alt="ai-search-visibility: What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see."></a>
+<p><a href="plugins/opencro/skills/ai-search-visibility"><b>ai-search-visibility</b></a><br>What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/ab-test-on-shopify"><img src="assets/cards/ab-test-on-shopify.png" alt="ab-test-on-shopify: Shopify A/B testing start to finish: check the traffic, write the test, pick how to run it and read the result."></a>
-<p><a href="plugins/jenz/skills/ab-test-on-shopify"><b>ab-test-on-shopify</b></a><br>Shopify A/B testing start to finish: check your traffic can answer it, write the test, pick how to run it (Shopify Rollouts, a testing app or Jenz) and read the result.</p>
+<a href="plugins/opencro/skills/cro-product-page-copy"><img src="assets/cards/cro-product-page-copy.png" alt="cro-product-page-copy: Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after."></a>
+<p><a href="plugins/opencro/skills/cro-product-page-copy"><b>cro-product-page-copy</b></a><br>Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after.</p>
+</td>
+<td width="50%" valign="top">
+<a href="plugins/opencro/skills/cro-test-plan"><img src="assets/cards/cro-test-plan.png" alt="cro-test-plan: Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test."></a>
+<p><a href="plugins/opencro/skills/cro-test-plan"><b>cro-test-plan</b></a><br>Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="plugins/opencro/skills/cro-test-sizing"><img src="assets/cards/cro-test-sizing.png" alt="cro-test-sizing: Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs."></a>
+<p><a href="plugins/opencro/skills/cro-test-sizing"><b>cro-test-sizing</b></a><br>Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs.</p>
+</td>
+<td width="50%" valign="top">
+<a href="plugins/opencro/skills/cro-test-readout"><img src="assets/cards/cro-test-readout.png" alt="cro-test-readout: A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it."></a>
+<p><a href="plugins/opencro/skills/cro-test-readout"><b>cro-test-readout</b></a><br>A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="plugins/opencro/skills/ab-test-on-shopify"><img src="assets/cards/ab-test-on-shopify.png" alt="ab-test-on-shopify: Shopify A/B testing start to finish: check the traffic, write the test, pick how to run it and read the result."></a>
+<p><a href="plugins/opencro/skills/ab-test-on-shopify"><b>ab-test-on-shopify</b></a><br>Shopify A/B testing start to finish: check your traffic can answer it, write the test, pick how to run it (Shopify Rollouts, a testing app or Jenz) and read the result.</p>
 </td>
 <td width="50%" valign="top" align="center">
 <p><br><br><b>Want the test run for you?</b><br>Jenz is an agentic CRO platform for ecommerce. It builds the test on your store, runs it and calls the winner, and you approve every step.<br><br><a href="https://jenz.ai/experiments/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills&utm_content=grid"><b>See how it works</b></a></p>
@@ -166,21 +166,21 @@ the A/B testing work from plan to sample size to statistical significance.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-setup"><img src="assets/cards/jenz-setup.png" alt="jenz-setup: Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store."></a>
-<p><a href="plugins/jenz/skills/jenz-setup"><b>jenz-setup</b></a><br>Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store.</p>
+<a href="plugins/opencro/skills/jenz-setup"><img src="assets/cards/jenz-setup.png" alt="jenz-setup: Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store."></a>
+<p><a href="plugins/opencro/skills/jenz-setup"><b>jenz-setup</b></a><br>Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-ask"><img src="assets/cards/jenz-ask.png" alt="jenz-ask: Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in."></a>
-<p><a href="plugins/jenz/skills/jenz-ask"><b>jenz-ask</b></a><br>Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in.</p>
+<a href="plugins/opencro/skills/jenz-ask"><img src="assets/cards/jenz-ask.png" alt="jenz-ask: Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in."></a>
+<p><a href="plugins/opencro/skills/jenz-ask"><b>jenz-ask</b></a><br>Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-brand-context"><img src="assets/cards/jenz-brand-context.png" alt="jenz-brand-context: Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them."></a>
-<p><a href="plugins/jenz/skills/jenz-brand-context"><b>jenz-brand-context</b></a><br>Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them.</p>
+<a href="plugins/opencro/skills/jenz-brand-context"><img src="assets/cards/jenz-brand-context.png" alt="jenz-brand-context: Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them."></a>
+<p><a href="plugins/opencro/skills/jenz-brand-context"><b>jenz-brand-context</b></a><br>Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them.</p>
 </td>
 <td width="50%" valign="top" align="center">
-<p><br><br><b>Next skill?</b><br>Tell us what you want your agent to do for your store.<br><br><a href="https://github.com/jenz-ai/cro-skills/issues"><b>Open an issue</b></a></p>
+<p><br><br><b>Next skill?</b><br>Tell us what you want your agent to do for your store.<br><br><a href="https://github.com/jenz-ai/OpenCRO/issues"><b>Open an issue</b></a></p>
 </td>
 </tr>
 </table>
@@ -210,24 +210,24 @@ Pick whatever matches where you already work. One command covers every coding ag
 adds the whole marketplace from its Plugins page. ChatGPT takes a skill as a file upload. And if you just want to try one,
 paste it into any chat.
 
-<p align="center"><img src="assets/install-v2.png" alt="Install: one npx command in the terminal, Add marketplace in the Claude app, Upload in ChatGPT, or paste a skill into any chat" width="100%"></p>
+<p align="center"><img src="assets/install-v3.png" alt="Install: one npx command in the terminal, Add marketplace in the Claude app, Upload in ChatGPT, or paste a skill into any chat" width="100%"></p>
 
 ### One command (Claude Code, Codex, Cursor and other agents)
 
 ```bash
-npx skills add jenz-ai/cro-skills
+npx skills add jenz-ai/OpenCRO
 ```
 
 It finds the skills and asks which agents to add them to. One skill only:
 
 ```bash
-npx skills add jenz-ai/cro-skills --skill cro-page-audit
+npx skills add jenz-ai/OpenCRO --skill cro-page-audit
 ```
 
 ### Claude app (claude.ai and desktop)
 
 1. Turn on code execution: **Settings > Capabilities > Code execution and file creation**.
-2. Go to **Plugins**, click **Add**, then **Add marketplace**, and add `jenz-ai/cro-skills`.
+2. Go to **Plugins**, click **Add**, then **Add marketplace**, and add `jenz-ai/OpenCRO`.
 
 Or upload one skill: download it from [meetjenz.com/audit](https://meetjenz.com/audit/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills),
 then **Plugins > Add > Upload plugin**. The page has a step-by-step guide with pictures.
@@ -235,11 +235,11 @@ then **Plugins > Add > Upload plugin**. The page has a step-by-step guide with p
 ### Claude Code
 
 ```
-/plugin marketplace add jenz-ai/cro-skills
-/plugin install jenz@jenz-cro-skills
+/plugin marketplace add jenz-ai/OpenCRO
+/plugin install opencro@opencro
 ```
 
-The skills then show up as `jenz:<skill-name>`.
+The skills then show up as `opencro:<skill-name>`.
 
 ### ChatGPT (Business, Enterprise, Edu)
 
@@ -344,14 +344,14 @@ your reviews, put a $ figure on what you lose, and check every finding before it
 ## Contributing
 
 Found a check that's wrong? Want a skill for subscriptions, B2B or the platform your store runs on? Open an
-[issue](https://github.com/jenz-ai/cro-skills/issues) or send a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has
+[issue](https://github.com/jenz-ai/OpenCRO/issues) or send a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has
 the skill template and the rules above that every new skill has to follow.
 
 ## Repository layout
 
 ```
-.claude-plugin/marketplace.json        the Claude marketplace (jenz-cro-skills)
-plugins/jenz/                          the plugin (jenz)
+.claude-plugin/marketplace.json        the Claude marketplace (opencro)
+plugins/opencro/                          the plugin (opencro)
 ├── .claude-plugin/plugin.json
 └── skills/<skill-name>/SKILL.md       one folder per skill, with a short README.md
 assets/                                the pictures in this README

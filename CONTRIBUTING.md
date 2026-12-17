@@ -1,9 +1,9 @@
 # Adding a skill
 
-Each skill is a folder under `plugins/jenz/skills/`:
+Each skill is a folder under `plugins/opencro/skills/`:
 
 ```
-plugins/jenz/skills/
+plugins/opencro/skills/
   your-skill-name/
     SKILL.md      the skill itself (required)
     README.md     a short page for people browsing GitHub (recommended)
