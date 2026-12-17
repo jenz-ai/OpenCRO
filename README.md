@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://meetjenz.com/audit/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills">
-    <img src="assets/banner.png" alt="Jenz CRO skills: free CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
+    <img src="assets/hero.png" alt="Jenz CRO skills: free CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
   </a>
 </p>
 
@@ -26,11 +26,11 @@ npx skills add jenz-ai/cro-skills
 ```
 
 <p align="center">
-  <img src="assets/loop.png" alt="The CRO loop: find where the store loses sales, plan tests, size them, test with Jenz, learn from the result, then again" width="100%">
+  <img src="assets/cro-loop.png" alt="The CRO loop: find where the store loses sales, plan tests, size them, test with Jenz, learn from the result, then again" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/report-example.png" alt="Example CRO audit report for a made-up store: the biggest leak, the funnel against healthy ranges, fixes and a plan" width="100%">
+  <img src="assets/example-report.png" alt="Example CRO audit report for a made-up store: the biggest leak, the funnel against healthy ranges, fixes and a plan" width="100%">
 </p>
 
 ## Skills
@@ -134,6 +134,8 @@ npx skills add jenz-ai/cro-skills
 
 ## Install
 
+<p align="center"><img src="assets/install.png" alt="Install: one npx command in the terminal, Add marketplace in the Claude app, Upload in ChatGPT, or paste a skill into any chat" width="100%"></p>
+
 ### One command (Claude Code, Codex, Cursor and other agents)
 
 ```bash
@@ -173,6 +175,8 @@ then **Plugins > Skills > Add > Upload from your computer**.
 Open a skill's `SKILL.md`, copy the text into a new chat in Claude or ChatGPT and press send. It works on any plan.
 
 ## Works with
+
+<p align="center"><img src="assets/works-with.png" alt="Works with Shopify, WooCommerce, Magento and Google Analytics 4 on the store side, and Claude, ChatGPT, Claude Code and Cursor on the AI side" width="100%"></p>
 
 | | Claude | ChatGPT | Claude Code | Cursor | Codex |
 |---|:---:|:---:|:---:|:---:|:---:|
