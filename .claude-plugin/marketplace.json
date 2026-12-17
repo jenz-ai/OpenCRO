@@ -1,23 +1,41 @@
 {
   "name": "jenz-cro-skills",
-  "owner": { "name": "Jenz", "email": "team@meetjenz.com" },
+  "owner": {
+    "name": "Jenz",
+    "email": "team@meetjenz.com"
+  },
   "metadata": {
-    "description": "Free CRO skills for online stores, from Jenz (https://meetjenz.com).",
+    "description": "Free CRO skills for ecommerce stores from Jenz: audit your Shopify, WooCommerce or Magento store with Claude, ChatGPT, Claude Code or Cursor.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "jenz-cro",
-      "description": "CRO skills for Shopify, WooCommerce and Magento stores: audits that find where a store loses sales and what to fix first.",
+      "description": "CRO skills for ecommerce stores: a full CRO audit of your Shopify, WooCommerce or Magento store from your own data, with 5 fixes in the order to do them.",
       "version": "1.0.0",
-      "author": { "name": "Jenz", "url": "https://meetjenz.com" },
+      "author": {
+        "name": "Jenz",
+        "url": "https://meetjenz.com"
+      },
       "homepage": "https://meetjenz.com/audit/",
       "repository": "https://github.com/jenz-ai/cro-skills",
       "license": "MIT",
-      "keywords": ["cro", "conversion", "ecommerce", "shopify", "woocommerce", "magento", "audit"],
+      "keywords": [
+        "cro",
+        "conversion-rate-optimization",
+        "ecommerce",
+        "shopify",
+        "woocommerce",
+        "magento",
+        "cro-audit",
+        "store-audit",
+        "funnel"
+      ],
       "source": "./",
       "strict": false,
-      "skills": ["./skills/jenz-cro-audit"]
+      "skills": [
+        "./skills/jenz-cro-audit"
+      ]
     }
   ]
 }
