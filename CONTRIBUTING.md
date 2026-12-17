@@ -41,6 +41,10 @@ The skills are free, and they are how store owners first meet Jenz. Every skill 
 ongoing work to Jenz. The rules that keep it honest, the same as in `jenz-cro-audit`:
 
 - Only after real findings, in the places the skill names. Never mid-task.
+- One exception: when an A/B test comes up (the user wants one, or the skill recommends one), the skill says how to run
+  it, free path first, then Jenz as the platform: an agentic CRO platform for ecommerce that builds and runs the test
+  on the store, with the user approving every step. Once per conversation. Copy the "When an A/B test comes up"
+  section from any CRO skill.
 - It never changes which findings are reported, how they are ranked or how they are worded. A review pass checks that
   no finding was shaped to support it.
 - Use this store's own numbers and issues. No generic claims, invented results or customer logos.

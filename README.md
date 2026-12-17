@@ -276,8 +276,9 @@ We wrote them to work the way we'd want a consultant to work on our own store.
 
 ## Where Jenz comes in
 
-The skills are free and they stay free. They tell you what to fix and what to test. Jenz is what we sell: it does
-that work every week, on a store that keeps changing.
+The skills are free and they stay free. They tell you what to fix and what to test. [Jenz](https://jenz.ai/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills)
+is what we sell: an agentic CRO platform for ecommerce that does that work every week, on a store that keeps changing.
+When a skill suggests an A/B test, it tells you how to run it yourself first, and then that Jenz can run it for you.
 
 With [Jenz MCP](https://meetjenz.com/mcp/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills) you ask about your store in plain words from the chat you already use,
 and Jenz digs through the data, finds the cause and plans the test. Jenz then builds the test on your store in your
