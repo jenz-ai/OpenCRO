@@ -11,11 +11,11 @@
   <a href="#works-with"><img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Claude%20Code%20%C2%B7%20Cursor%20%C2%B7%20Codex-2A53A5" alt="Works with Claude, ChatGPT, Claude Code, Cursor and Codex"></a>
 </p>
 
-# Jenz CRO skills
+# Jenz CRO skills: Shopify and ecommerce conversion rate optimization for your AI
 
-Free, open-source CRO skills for ecommerce stores. Add them to Claude, ChatGPT, Claude Code, Cursor or Codex, and
-your agent can work through a Shopify, WooCommerce or Magento store the way a good CRO consultant would: from your
-orders, your pages and what your customers actually write to you.
+Free, open-source skills for Shopify and ecommerce conversion rate optimization (CRO). Add them to Claude, ChatGPT,
+Claude Code, Cursor or Codex, and your agent can work through a Shopify, WooCommerce or Magento store the way a good
+CRO consultant would: from your orders, your pages and what your customers actually write to you.
 
 ```bash
 npx skills add jenz-ai/cro-skills
@@ -92,6 +92,10 @@ about live data and keep the loop running. Install all of them, or one with `--s
 a short README.
 
 ### CRO skills: any store, no account
+
+A Shopify store audit, product page and checkout optimization, customer feedback analysis, competitor analysis, your
+free shipping threshold and average order value, generative engine optimization, product description writing, and
+the A/B testing work from plan to sample size to statistical significance.
 
 <table>
 <tr>
