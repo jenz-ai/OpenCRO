@@ -35,7 +35,7 @@ the MIT license. Fork them, change them, run them on client stores.
 
 [Quick start](#quick-start) · [The CRO loop](#the-cro-loop) · [What you get](#what-you-get) · [Skills](#skills) ·
 [Starter prompts](#starter-prompts) · [Install](#install) · [Works with](#works-with) ·
-[The rules](#the-rules-every-skill-follows) · [FAQ](#faq) · [Contributing](#contributing)
+[The rules](#the-rules-every-skill-follows) · [FAQ](#faq)
 
 ## Quick start
 
@@ -180,7 +180,7 @@ the A/B testing work from plan to sample size to statistical significance.
 <p><a href="plugins/opencro/skills/jenz-brand-context"><b>jenz-brand-context</b></a><br>Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them.</p>
 </td>
 <td width="50%" valign="top" align="center">
-<p><br><br><b>Next skill?</b><br>Tell us what you want your agent to do for your store.<br><br><a href="https://github.com/jenz-ai/OpenCRO/issues"><b>Open an issue</b></a></p>
+<p><br><br><b>Want it run for you?</b><br>Jenz is an agentic CRO platform for ecommerce. It builds the test on your store, runs it and calls the winner.<br><br><a href="https://jenz.ai/experiments/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills&utm_content=grid"><b>See how it works</b></a></p>
 </td>
 </tr>
 </table>
@@ -341,17 +341,13 @@ tell you to ship the change and compare 4 weeks before and after instead.
 A checklist lists what stores in general get wrong. These skills look at your orders, your funnel, your pages and
 your reviews, put a $ figure on what you lose, and check every finding before it reaches you.
 
-## Contributing
-
-Found a check that's wrong? Want a skill for subscriptions, B2B or the platform your store runs on? Open an
-[issue](https://github.com/jenz-ai/OpenCRO/issues) or send a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has
-the skill template and the rules above that every new skill has to follow.
-
 ## Repository layout
 
 ```
 .claude-plugin/marketplace.json        the Claude marketplace (opencro)
-plugins/opencro/                          the plugin (opencro)
+.agents/plugins/marketplace.json       the ChatGPT and Codex marketplace
+plugins/opencro/                       the plugin (opencro)
+├── plugin.json
 ├── .claude-plugin/plugin.json
 └── skills/<skill-name>/SKILL.md       one folder per skill, with a short README.md
 assets/                                the pictures in this README
