@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "opencro",
+  "version": "1.0.0",
+  "description": "CRO skills for ecommerce stores from Jenz: audit your store, a page or your checkout, read what customers say, check your offer and how AI search sees you, plan, size and read A/B tests. Plus Jenz skills that connect your agent to Jenz MCP.",
+  "author": {
+    "name": "Jenz",
+    "url": "https://meetjenz.com"
+  },
+  "homepage": "https://github.com/jenz-ai/OpenCRO",
+  "repository": "https://github.com/jenz-ai/OpenCRO",
+  "license": "MIT",
+  "keywords": [
+    "cro",
+    "conversion-rate-optimization",
+    "ecommerce",
+    "shopify",
+    "woocommerce",
+    "magento",
+    "ab-testing",
+    "cro-audit",
+    "ai-search",
+    "agent-skills",
+    "jenz"
+  ]
+}
