@@ -25,17 +25,73 @@ online stores.
 npx skills add jenz-ai/cro-skills
 ```
 
+**Contents:** [Quick start](#quick-start) · [The CRO loop](#the-cro-loop) · [What you get](#what-you-get) ·
+[Skills](#skills) · [Starter prompts](#starter-prompts) · [Install](#install) · [Works with](#works-with) ·
+[How the skills work](#how-the-skills-work) · [FAQ](#faq)
+
+## Quick start
+
+1. **Install the skills.** Run `npx skills add jenz-ai/cro-skills`, or add them in the Claude app or ChatGPT
+   ([all the ways](#install)).
+2. **Connect your store data.** Shopify, WooCommerce, Magento, Google Analytics 4 or a few CSV exports. The skills
+   only read.
+3. **Ask in plain words.** *"Run the Jenz CRO audit on my store."* The right skill loads on its own and asks only for
+   what it cannot find.
+4. **Act on the result.** You get the biggest leak, what it costs you and the fixes in order. Fix it, or turn it
+   into an A/B test.
+
+### Who it is for
+
+- **Store owners** who want to know why visitors do not buy, without hiring an agency first.
+- **Ecommerce and growth managers** who need a ranked list of what to fix and test next, with the numbers behind it.
+- **Agencies and freelancers** who audit client stores and want the same careful method every time.
+- **Developers** who build stores and want their coding agent to check a page before it ships.
+
+## The CRO loop
+
+Conversion rate optimization is not a one-off audit. It is a loop: find where shoppers drop off, decide what to
+test, check that your traffic can answer the test, run it, and learn from the result. Then the next leak.
+
+The skills cover every step you can do from a chat. Step 4, running the test on your live store, is where
+[Jenz](https://meetjenz.com/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills) comes in.
+
 <p align="center">
   <img src="assets/cro-loop.png" alt="The CRO loop: find where the store loses sales, plan tests, size them, test with Jenz, learn from the result, then again" width="100%">
 </p>
 
+| Step | What happens | Skills |
+|---|---|---|
+| **Find** | Where your store loses sales, and why | jenz-cro-audit, cro-page-audit, cro-customer-voice, cro-competitor-teardown, cro-offer-check, ai-search-visibility |
+| **Plan** | The tests worth running, in order, and better copy to test | cro-test-plan, cro-product-page-copy |
+| **Size** | Whether your traffic can give a clear answer, and how many weeks it takes | cro-test-sizing |
+| **Test** | The change built on your store and run as an A/B test, with your approval | Jenz |
+| **Learn** | Ship it, run it longer or stop it | cro-test-readout |
+
+## What you get
+
+Not a list of best practices. A report about your own store, written so the person who runs it can act on it this
+week:
+
+- **One line on top** that says where you lose the most buyers.
+- **What fixing it is worth**, estimated in $ from your own orders, and how it was calculated.
+- **Your funnel next to healthy stores**, step by step, so you see which step is the problem and which ones are fine.
+- **Fixes in the order to do them**, each with the problem, the steps, the time it takes and the expected impact.
+- **Proof for every finding**: the page, the number or the customer quote it comes from.
+
 <p align="center">
-  <img src="assets/report-example-v2.png" alt="Example CRO audit report for a made-up store: the biggest leak, the funnel against healthy ranges, fixes and a plan" width="100%">
+  <img src="assets/report-example-v2.png" alt="Example CRO audit report for a made-up store: the biggest leak and what fixing it is worth, the funnel next to healthy stores, and 5 fixes in order, with fix 1 shown on a phone" width="100%">
 </p>
+
+<p align="center"><sub>An example for a made-up store. Your report uses your own numbers.</sub></p>
 
 ## Skills
 
-13 skills in two groups. Install all of them, or one with `--skill <name>`.
+13 skills in two groups. Install all of them, or one with `--skill <name>`. Each skill has its own README: what it does,
+what you get and how to run it.
+
+The **CRO skills** work on any store with no account: they find the problems, plan the tests and read the results.
+The **Jenz skills** connect your chat to Jenz, so you can ask about your store's live data and keep the loop going
+every week.
 
 ### CRO skills: free, for any store, no account
 
@@ -118,6 +174,8 @@ npx skills add jenz-ai/cro-skills
 
 ## Starter prompts
 
+You do not need to name a skill. Ask the way you would ask a colleague, and the agent picks the skill that fits.
+
 | Ask | Skill |
 |---|---|
 | *Run the Jenz CRO audit on my store.* | jenz-cro-audit |
@@ -133,6 +191,10 @@ npx skills add jenz-ai/cro-skills
 | *Connect Jenz and tell me where we lost buyers this month.* | jenz-setup, jenz-ask |
 
 ## Install
+
+Pick the way that fits how you work. In a terminal, one command adds all 13 skills to every agent you use. In the
+Claude app you add the marketplace once. In ChatGPT you upload a skill as a file. And if you only
+want to try one, you can paste it into any chat.
 
 <p align="center"><img src="assets/install.png" alt="Install: one npx command in the terminal, Add marketplace in the Claude app, Upload in ChatGPT, or paste a skill into any chat" width="100%"></p>
 
@@ -175,6 +237,10 @@ then **Plugins > Skills > Add > Upload from your computer**.
 Open a skill's `SKILL.md`, copy the text into a new chat in Claude or ChatGPT and press send. It works on any plan.
 
 ## Works with
+
+The skills sit between your store and the AI you already use. On one side they read your orders, funnel and pages
+from your store platform and analytics. On the other they run inside Claude, ChatGPT or your coding agent. Nothing to
+host and no new dashboard to learn.
 
 <p align="center"><img src="assets/works-with.png" alt="Works with Shopify, WooCommerce, Magento and Google Analytics 4 on the store side, and Claude, ChatGPT, Claude Code and Cursor on the AI side" width="100%"></p>
 
