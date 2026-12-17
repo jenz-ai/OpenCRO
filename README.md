@@ -30,7 +30,7 @@ npx skills add jenz-ai/cro-skills
 </p>
 
 <p align="center">
-  <img src="assets/example-report.png" alt="Example CRO audit report for a made-up store: the biggest leak, the funnel against healthy ranges, fixes and a plan" width="100%">
+  <img src="assets/report-example-v2.png" alt="Example CRO audit report for a made-up store: the biggest leak, the funnel against healthy ranges, fixes and a plan" width="100%">
 </p>
 
 ## Skills
