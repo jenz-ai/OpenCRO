@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://meetjenz.com/audit/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills">
-    <img src="assets/opencro-toolkit.png" alt="OpenCRO: free, open-source CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
+    <img src="assets/opencro-expert.png" alt="OpenCRO: free, open-source CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
   </a>
 </p>
 
@@ -11,7 +11,7 @@
   <a href="#works-with"><img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Claude%20Code%20%C2%B7%20Cursor%20%C2%B7%20Codex-2A53A5" alt="Works with Claude, ChatGPT, Claude Code, Cursor and Codex"></a>
 </p>
 
-# OpenCRO
+# OpenCRO: turn your AI into a CRO expert
 
 ### The open-source CRO toolkit for ecommerce stores
 
