@@ -2,7 +2,7 @@
 
 # Shopify store audit for conversion rate optimization
 
-`jenz-cro-audit` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`jenz-cro-audit` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 This is a Shopify store audit for conversion rate optimization that your own AI agent runs on your own store data. It
 finds the funnel stage where the store loses the most money, walks your best seller's product page, cart and checkout

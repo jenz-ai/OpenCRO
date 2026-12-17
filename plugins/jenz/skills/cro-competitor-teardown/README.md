@@ -2,7 +2,7 @@
 
 # Shopify competitor analysis, page by page
 
-`cro-competitor-teardown` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-competitor-teardown` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 `cro-competitor-teardown` runs a Shopify competitor analysis on one page at a time. It puts your product page, cart,
 checkout or home page next to 3 to 5 real competitors, captured on a phone under the same conditions on the same day,

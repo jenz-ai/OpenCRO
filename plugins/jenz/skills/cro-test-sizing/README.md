@@ -2,7 +2,7 @@
 
 # A/B test sample size and minimum detectable effect for your store
 
-`cro-test-sizing` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-test-sizing` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 This skill works out the A/B test sample size and minimum detectable effect for a test on your store, from your real
 traffic, before anyone builds anything. It tells you whether the test can reach a clear answer, how long to run it, and

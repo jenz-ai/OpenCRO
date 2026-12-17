@@ -2,7 +2,7 @@
 
 # Customer feedback analysis for online stores
 
-`cro-customer-voice` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-customer-voice` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 `cro-customer-voice` is customer feedback analysis for store owners on Shopify, WooCommerce or Magento. It reads your
 reviews, support tickets, chat logs and survey answers, counts why people buy and what almost stopped them, and quotes

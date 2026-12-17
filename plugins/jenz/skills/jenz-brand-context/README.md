@@ -2,7 +2,7 @@
 
 # Brand guidelines for AI: teach Jenz your brand and product facts
 
-`jenz-brand-context` · one of the [Jenz CRO skills](../../../../README.md) · MIT
+`jenz-brand-context` · one of the [OpenCRO](../../../../README.md) skills · MIT
 
 This skill turns your store's site into brand guidelines for AI, so Jenz knows your store the way your team does. It
 reads your pages, asks you only what it can't find, and shows you everything before anything is sent. It's for store

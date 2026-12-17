@@ -2,7 +2,7 @@
 
 # Generative engine optimization (GEO) for online stores
 
-`ai-search-visibility` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`ai-search-visibility` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 This skill is a practical generative engine optimization check for ecommerce: it shows what ChatGPT, Google AI
 Overviews, Perplexity and Gemini actually get when they read your store, and whether that matches what a shopper sees.

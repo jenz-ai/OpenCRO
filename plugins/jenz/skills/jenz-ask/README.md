@@ -2,7 +2,7 @@
 
 # Shopify analytics with AI: ask your store data questions in Claude or ChatGPT
 
-`jenz-ask` · one of the [Jenz CRO skills](../../../../README.md) · MIT
+`jenz-ask` · one of the [OpenCRO](../../../../README.md) skills · MIT
 
 With this skill you ask your store data questions in Claude or ChatGPT (or Cursor), and Jenz answers from your store.
 It sharpens each question before sending it, waits for Jenz instead of guessing, and turns the answer into a decision

@@ -2,7 +2,7 @@
 
 # A/B testing plan for Shopify and ecommerce stores
 
-`cro-test-plan` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-test-plan` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 This skill turns your findings into a Shopify A/B testing plan for the next 8 to 12 weeks: which tests, in what order,
 on which page, for how long, and what counts as a win. It works the same for WooCommerce and Magento stores. It's built

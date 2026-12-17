@@ -2,7 +2,7 @@
 
 # Product description writing from your customers' own words
 
-`cro-product-page-copy` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-product-page-copy` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 This skill does product description writing the way a careful conversion copywriter would: from your store's own facts
 and the words your customers already use, with every line true and sourced. It rewrites the headline, first screen,

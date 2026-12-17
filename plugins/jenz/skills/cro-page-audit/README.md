@@ -2,7 +2,7 @@
 
 # Product page optimization and checkout audit for Shopify and WooCommerce
 
-`cro-page-audit` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-page-audit` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 `cro-page-audit` does product page optimization the way a shopper would judge the page: on a phone first, then on
 desktop, one question at a time. Give it the URL of a product page, collection page, landing page, cart or checkout and

@@ -2,7 +2,7 @@
 
 # Free shipping threshold and average order value check
 
-`cro-offer-check` · one of the free [Jenz CRO skills](../../../../README.md) · MIT
+`cro-offer-check` · one of the free [OpenCRO](../../../../README.md) skills · MIT
 
 `cro-offer-check` tests your free shipping threshold and average order value against your store's own orders. It
 reads the offer the way a shopper sees it on a phone, runs the numbers on 90 days of orders, and checks that your

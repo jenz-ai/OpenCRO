@@ -2,7 +2,7 @@
 
 # A/B test statistical significance and results, read properly
 
-`cro-test-readout` · one of the [Jenz CRO skills](../../../../README.md) · MIT
+`cro-test-readout` · one of the [OpenCRO](../../../../README.md) skills · MIT
 
 This skill checks A/B test statistical significance the way a careful reviewer would: first whether the numbers can be
 trusted, then what they say, then what to do. Paste your numbers or upload your testing tool's export, and you get a

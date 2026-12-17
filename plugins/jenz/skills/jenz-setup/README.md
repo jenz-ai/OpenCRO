@@ -2,7 +2,7 @@
 
 # Set up Jenz MCP: an ecommerce MCP server for your Shopify store
 
-`jenz-setup` · one of the [Jenz CRO skills](../../../../README.md) · MIT
+`jenz-setup` · one of the [OpenCRO](../../../../README.md) skills · MIT
 
 This skill connects Jenz MCP, an ecommerce MCP server, to the AI app you already use and checks that it works. Then it
 asks Jenz three first questions about your store, so you see real answers instead of a blank connector. It's for store
