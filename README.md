@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://meetjenz.com/audit/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills">
-    <img src="assets/opencro-hero.png" alt="OpenCRO: free, open-source CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
+    <img src="assets/opencro-banner.png" alt="OpenCRO: free, open-source CRO skills for ecommerce stores, for Claude, ChatGPT, Claude Code, Cursor and Codex" width="100%">
   </a>
 </p>
 
