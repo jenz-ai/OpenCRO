@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="#skills"><img src="https://img.shields.io/badge/skills-13-2A53A5" alt="13 skills"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/skills-14-2A53A5" alt="14 skills"></a>
   <a href="https://github.com/jenz-ai/cro-skills/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2A53A5" alt="MIT license"></a>
   <a href="#install"><img src="https://img.shields.io/badge/install-npx%20skills%20add%20jenz--ai%2Fcro--skills-0F1115" alt="Install with npx skills add jenz-ai/cro-skills"></a>
   <a href="#works-with"><img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Claude%20Code%20%C2%B7%20Cursor%20%C2%B7%20Codex-2A53A5" alt="Works with Claude, ChatGPT, Claude Code, Cursor and Codex"></a>
@@ -62,7 +62,7 @@ The skills cover every step you can do from a chat. Running the test on a live s
 change the store and watch the numbers for weeks. That part is what [Jenz](https://meetjenz.com/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills) does.
 
 <p align="center">
-  <img src="assets/cro-loop.png" alt="The CRO loop: find where the store loses sales, plan tests, size them, test with Jenz, learn from the result, then again" width="100%">
+  <img src="assets/cro-loop-v2.png" alt="The CRO loop: find where the store loses sales, plan tests, size them, test with Jenz, learn from the result, then again" width="100%">
 </p>
 
 | Step | What happens | Skills |
@@ -70,7 +70,7 @@ change the store and watch the numbers for weeks. That part is what [Jenz](https
 | Find | Where your store loses sales, and why | jenz-cro-audit, cro-page-audit, cro-customer-voice, cro-competitor-teardown, cro-offer-check, ai-search-visibility |
 | Plan | The tests worth running, in order, and new copy to test | cro-test-plan, cro-product-page-copy |
 | Size | Whether your traffic can give a clear answer, and how many weeks that takes | cro-test-sizing |
-| Test | The change built on your store and run as an A/B test, with your approval | Jenz |
+| Test | The test set up and run on your store: by yourself with Shopify Rollouts or a testing app, or by Jenz with your approval | ab-test-on-shopify, Jenz |
 | Learn | Ship it, run it longer or stop it | cro-test-readout |
 
 ## What you get
@@ -89,7 +89,7 @@ something a customer wrote.
 
 ## Skills
 
-13 skills. Ten of them work on any store with no account. The other three connect your chat to Jenz, so you can ask
+14 skills. Eleven of them work on any store with no account. The other three connect your chat to Jenz, so you can ask
 about live data and keep the loop running. Install all of them, or one with `--skill <name>`. Each skill folder has
 a short README.
 
@@ -150,6 +150,15 @@ the A/B testing work from plan to sample size to statistical significance.
 <p><a href="plugins/jenz/skills/cro-test-readout"><b>cro-test-readout</b></a><br>A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="plugins/jenz/skills/ab-test-on-shopify"><img src="assets/cards/ab-test-on-shopify.png" alt="ab-test-on-shopify: Shopify A/B testing start to finish: check the traffic, write the test, pick how to run it and read the result."></a>
+<p><a href="plugins/jenz/skills/ab-test-on-shopify"><b>ab-test-on-shopify</b></a><br>Shopify A/B testing start to finish: check your traffic can answer it, write the test, pick how to run it (Shopify Rollouts, a testing app or Jenz) and read the result.</p>
+</td>
+<td width="50%" valign="top" align="center">
+<p><br><br><b>Want the test run for you?</b><br>Jenz is an agentic CRO platform for ecommerce. It builds the test on your store, runs it and calls the winner, and you approve every step.<br><br><a href="https://jenz.ai/experiments/?utm_source=github&utm_medium=readme&utm_campaign=cro-skills&utm_content=grid"><b>See how it works</b></a></p>
+</td>
+</tr>
 </table>
 
 ### Jenz skills: for Jenz MCP
@@ -190,6 +199,7 @@ You don't need to remember skill names. Ask the way you'd ask a colleague, and t
 | *What does ChatGPT see when it reads our store?* | ai-search-visibility |
 | *Rewrite our best seller's product page from what customers say.* | cro-product-page-copy |
 | *Turn these findings into a test plan for the next quarter.* | cro-test-plan |
+| *How do I run an A/B test on Shopify?* | ab-test-on-shopify |
 | *Do we have enough traffic to test our cart page?* | cro-test-sizing |
 | *Our test ended. Should we ship it?* | cro-test-readout |
 | *Connect Jenz and tell me where we lost buyers this month.* | jenz-setup, jenz-ask |
@@ -200,7 +210,7 @@ Pick whatever matches where you already work. One command covers every coding ag
 adds the whole marketplace from its Plugins page. ChatGPT takes a skill as a file upload. And if you just want to try one,
 paste it into any chat.
 
-<p align="center"><img src="assets/install.png" alt="Install: one npx command in the terminal, Add marketplace in the Claude app, Upload in ChatGPT, or paste a skill into any chat" width="100%"></p>
+<p align="center"><img src="assets/install-v2.png" alt="Install: one npx command in the terminal, Add marketplace in the Claude app, Upload in ChatGPT, or paste a skill into any chat" width="100%"></p>
 
 ### One command (Claude Code, Codex, Cursor and other agents)
 
