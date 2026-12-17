@@ -42,51 +42,51 @@ npx skills add jenz-ai/cro-skills
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-cro-audit"><img src="assets/skills/jenz-cro-audit.png" alt="jenz-cro-audit: The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them."></a>
+<a href="plugins/jenz/skills/jenz-cro-audit"><img src="assets/cards/jenz-cro-audit.png" alt="jenz-cro-audit: The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them."></a>
 <p><a href="plugins/jenz/skills/jenz-cro-audit"><b>jenz-cro-audit</b></a><br>The full CRO audit from your own store data: your biggest leak and what fixing it is worth, your funnel next to benchmarks, and 5 fixes in the order to do them.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-page-audit"><img src="assets/skills/cro-page-audit.png" alt="cro-page-audit: One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout."></a>
+<a href="plugins/jenz/skills/cro-page-audit"><img src="assets/cards/cro-page-audit.png" alt="cro-page-audit: One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout."></a>
 <p><a href="plugins/jenz/skills/cro-page-audit"><b>cro-page-audit</b></a><br>One page on phone and desktop, checked against the questions a shopper has right there: product page, collection, landing page, cart or checkout.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-customer-voice"><img src="assets/skills/cro-customer-voice.png" alt="cro-customer-voice: Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer."></a>
+<a href="plugins/jenz/skills/cro-customer-voice"><img src="assets/cards/cro-customer-voice.png" alt="cro-customer-voice: Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer."></a>
 <p><a href="plugins/jenz/skills/cro-customer-voice"><b>cro-customer-voice</b></a><br>Reviews, support tickets and surveys turned into counted reasons to buy and counted worries, with real quotes, and what your site does not yet answer.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-competitor-teardown"><img src="assets/skills/cro-competitor-teardown.png" alt="cro-competitor-teardown: One page type next to 3 to 5 competitors, and the gaps turned into tests for your store."></a>
+<a href="plugins/jenz/skills/cro-competitor-teardown"><img src="assets/cards/cro-competitor-teardown.png" alt="cro-competitor-teardown: One page type next to 3 to 5 competitors, and the gaps turned into tests for your store."></a>
 <p><a href="plugins/jenz/skills/cro-competitor-teardown"><b>cro-competitor-teardown</b></a><br>One page type next to 3 to 5 competitors, and the gaps turned into tests for your store.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-offer-check"><img src="assets/skills/cro-offer-check.png" alt="cro-offer-check: Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values."></a>
+<a href="plugins/jenz/skills/cro-offer-check"><img src="assets/cards/cro-offer-check.png" alt="cro-offer-check: Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values."></a>
 <p><a href="plugins/jenz/skills/cro-offer-check"><b>cro-offer-check</b></a><br>Free shipping threshold, bundles, quantity breaks, subscriptions and returns, checked against your real order values.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/ai-search-visibility"><img src="assets/skills/ai-search-visibility.png" alt="ai-search-visibility: What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see."></a>
+<a href="plugins/jenz/skills/ai-search-visibility"><img src="assets/cards/ai-search-visibility.png" alt="ai-search-visibility: What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see."></a>
 <p><a href="plugins/jenz/skills/ai-search-visibility"><b>ai-search-visibility</b></a><br>What ChatGPT, Google AI Overviews, Perplexity and Gemini can read about your store, next to what shoppers see.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-product-page-copy"><img src="assets/skills/cro-product-page-copy.png" alt="cro-product-page-copy: Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after."></a>
+<a href="plugins/jenz/skills/cro-product-page-copy"><img src="assets/cards/cro-product-page-copy.png" alt="cro-product-page-copy: Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after."></a>
 <p><a href="plugins/jenz/skills/cro-product-page-copy"><b>cro-product-page-copy</b></a><br>Product page copy rewritten from your own facts and your customers' words, every claim true, with a before and after.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-test-plan"><img src="assets/skills/cro-test-plan.png" alt="cro-test-plan: Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test."></a>
+<a href="plugins/jenz/skills/cro-test-plan"><img src="assets/cards/cro-test-plan.png" alt="cro-test-plan: Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test."></a>
 <p><a href="plugins/jenz/skills/cro-test-plan"><b>cro-test-plan</b></a><br>Findings turned into a ranked A/B test plan: hypothesis, metric, guardrails and timing for each test.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-test-sizing"><img src="assets/skills/cro-test-sizing.png" alt="cro-test-sizing: Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs."></a>
+<a href="plugins/jenz/skills/cro-test-sizing"><img src="assets/cards/cro-test-sizing.png" alt="cro-test-sizing: Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs."></a>
 <p><a href="plugins/jenz/skills/cro-test-sizing"><b>cro-test-sizing</b></a><br>Whether your traffic can answer a test: the sample size, the smallest change it can detect and how many weeks it needs.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/cro-test-readout"><img src="assets/skills/cro-test-readout.png" alt="cro-test-readout: A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it."></a>
+<a href="plugins/jenz/skills/cro-test-readout"><img src="assets/cards/cro-test-readout.png" alt="cro-test-readout: A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it."></a>
 <p><a href="plugins/jenz/skills/cro-test-readout"><b>cro-test-readout</b></a><br>A finished test read properly: the split checked, the result with its range, the guardrails, and ship it, run it longer or stop it.</p>
 </td>
 </tr>
@@ -97,17 +97,17 @@ npx skills add jenz-ai/cro-skills
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-setup"><img src="assets/skills/jenz-setup.png" alt="jenz-setup: Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store."></a>
+<a href="plugins/jenz/skills/jenz-setup"><img src="assets/cards/jenz-setup.png" alt="jenz-setup: Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store."></a>
 <p><a href="plugins/jenz/skills/jenz-setup"><b>jenz-setup</b></a><br>Connects Jenz MCP to Claude, ChatGPT or Cursor, checks it works, and asks Jenz the first three questions about your store.</p>
 </td>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-ask"><img src="assets/skills/jenz-ask.png" alt="jenz-ask: Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in."></a>
+<a href="plugins/jenz/skills/jenz-ask"><img src="assets/cards/jenz-ask.png" alt="jenz-ask: Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in."></a>
 <p><a href="plugins/jenz/skills/jenz-ask"><b>jenz-ask</b></a><br>Ask Jenz about your store's data from your own chat, follow up, and run a weekly check-in.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="plugins/jenz/skills/jenz-brand-context"><img src="assets/skills/jenz-brand-context.png" alt="jenz-brand-context: Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them."></a>
+<a href="plugins/jenz/skills/jenz-brand-context"><img src="assets/cards/jenz-brand-context.png" alt="jenz-brand-context: Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them."></a>
 <p><a href="plugins/jenz/skills/jenz-brand-context"><b>jenz-brand-context</b></a><br>Gathers your brand and product facts and sends them to Jenz as drafts, for you to review before Jenz uses them.</p>
 </td>
 <td width="50%" valign="top" align="center">
