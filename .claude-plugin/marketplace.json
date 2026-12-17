@@ -1,41 +1,25 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "jenz-cro-skills",
   "owner": {
     "name": "Jenz",
     "email": "team@meetjenz.com"
   },
   "metadata": {
-    "description": "Free CRO skills for ecommerce stores from Jenz: audit your Shopify, WooCommerce or Magento store with Claude, ChatGPT, Claude Code or Cursor.",
+    "description": "Free CRO skills for ecommerce stores from Jenz, and skills that connect your agent to Jenz.",
     "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "jenz-cro",
-      "description": "CRO skills for ecommerce stores: a full CRO audit of your Shopify, WooCommerce or Magento store from your own data, with 5 fixes in the order to do them.",
-      "version": "1.0.0",
+      "name": "jenz",
+      "description": "CRO skills for ecommerce stores: audits, customer voice, offer and AI search checks, A/B test planning, sizing and readouts. Plus Jenz skills for Jenz MCP.",
       "author": {
         "name": "Jenz",
         "url": "https://meetjenz.com"
       },
-      "homepage": "https://meetjenz.com/audit/",
-      "repository": "https://github.com/jenz-ai/cro-skills",
-      "license": "MIT",
-      "keywords": [
-        "cro",
-        "conversion-rate-optimization",
-        "ecommerce",
-        "shopify",
-        "woocommerce",
-        "magento",
-        "cro-audit",
-        "store-audit",
-        "funnel"
-      ],
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/jenz-cro-audit"
-      ]
+      "source": "./plugins/jenz",
+      "category": "productivity",
+      "homepage": "https://github.com/jenz-ai/cro-skills"
     }
   ]
 }

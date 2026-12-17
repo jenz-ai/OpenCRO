@@ -1,9 +1,9 @@
 # Adding a skill
 
-Each skill is a folder under `skills/`:
+Each skill is a folder under `plugins/jenz/skills/`:
 
 ```
-skills/
+plugins/jenz/skills/
   your-skill-name/
     SKILL.md      the skill itself (required)
     README.md     a short page for people browsing GitHub (recommended)
@@ -11,9 +11,8 @@ skills/
 
 Then:
 
-1. Add the folder to the `skills` list in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json).
-2. Add a row to the Skills table in [README.md](README.md).
-3. Check it: `claude plugin validate .` and `npx skills add . --list` from the repo root.
+1. Add a row to the Skills table and the starter prompts in [README.md](README.md), and raise the skills count in its badge.
+2. Check it: `claude plugin validate .` and `npx skills add . --list` from the repo root.
 
 ## SKILL.md
 
